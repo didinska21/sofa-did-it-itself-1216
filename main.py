@@ -218,15 +218,15 @@ def scene():
     # the exhibit: torn sofa on the bench platform
     box(70, 690, 954, 752, WOOD_D)
     box(70, 690, 954, 706, WOOD_L)
-    round_box_o(120, 330, 904, 640, 54, SOFA, 9)
-    round_box(152, 360, 494, 552, 38, SOFA_L)
-    round_box(530, 360, 872, 552, 38, SOFA_L)
+    round_box_o(64, 318, 960, 646, 54, SOFA, 9)
+    round_box(98, 350, 494, 556, 38, SOFA_L)
+    round_box(530, 350, 926, 556, 38, SOFA_L)
     for bx in (246, 402, 626, 782):
         oval(bx, 456, 11, 11, SOFA_D)
-    round_box_o(152, 560, 498, 660, 32, SOFA_D, 8)
-    round_box_o(526, 560, 872, 660, 32, SOFA_D, 8)
-    round_box_o(86, 458, 210, 694, 46, SOFA, 9)
-    round_box_o(814, 458, 938, 694, 46, SOFA, 9)
+    round_box_o(104, 562, 498, 664, 32, SOFA_D, 8)
+    round_box_o(526, 562, 920, 664, 32, SOFA_D, 8)
+    round_box_o(44, 452, 188, 698, 46, SOFA, 9)
+    round_box_o(836, 452, 980, 698, 46, SOFA, 9)
     # jagged tears with dark holes, hanging flaps, coil springs
     shape_o([(204, 392), (272, 356), (308, 414), (374, 376), (404, 452),
              (456, 432), (434, 520), (362, 496), (324, 552), (258, 504),
@@ -235,14 +235,14 @@ def scene():
              (708, 476), (668, 516), (640, 458)], HOLE, 7)
     shape_o([(258, 504), (324, 552), (292, 618), (242, 570)], SOFA_D, 6)
     shape_o([(708, 476), (780, 496), (752, 562), (702, 528)], SOFA_D, 6)
-    for sx, sy in ((318, 456), (692, 448)):
+    for sx, sy in ((306, 456), (684, 448)):
         for i in range(4):
-            curve(sx + i * 26, sy, 15, 22, 0, math.tau, 6, (168, 176, 186))
-    stuffing(262, 384, 74, dice, 11)
-    stuffing(440, 506, 50, dice, 8)
-    stuffing(812, 484, 54, dice, 9)
-    stuffing(188, 528, 58, dice, 8)
-    stuffing(842, 552, 62, dice, 8)
+            curve(sx + i * 34, sy, 20, 29, 0, math.tau, 7, (176, 184, 194))
+    stuffing(246, 392, 96, dice, 13)
+    stuffing(440, 506, 56, dice, 9)
+    stuffing(830, 472, 82, dice, 11)
+    stuffing(168, 536, 70, dice, 9)
+    stuffing(866, 560, 72, dice, 9)
     for cx, cy, sc in ((150, 292, 40), (330, 216, 32), (700, 228, 36),
                        (892, 330, 34), (96, 430, 30), (940, 452, 30)):
         stuffing(cx, cy, sc, dice, 7)
