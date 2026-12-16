@@ -16,3 +16,18 @@ a hand-drawn stroke font) draws the courtroom at 2x supersampling,
 box-downsamples to 1024x1024, and encodes the PNG by hand (`zlib` + CRC
 chunks). A seeded LCG scatters the fluff, so output is byte-identical on
 every run.
+
+## Scene anatomy
+
+- The defendant: big golden retriever, chest out, half-lidded side-eye,
+  one brow cocked, smug grin, paw raised, fluff on head, nose and paw.
+- The exhibit: magenta sofa with two jagged cushion tears, coil springs,
+  torn flaps, stuffing bursting and scattered with fabric scraps.
+- The court: navy panelled wall, brass scales seal, law books, gavel on
+  its sound block, and the case plaque — "CASE NO 1: 0 WITNESSES".
+
+## Run
+
+```sh
+python3 -P -s main.py   # writes /output/entry.png (1024x1024)
+```
