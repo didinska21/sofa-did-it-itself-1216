@@ -7,3 +7,12 @@
 Court is in session. The defendant — a golden retriever, fluff on its head,
 paw raised — sits proudly in the remains of the sofa and delivers its entire
 defence: the sofa did it to itself. Case No. 1: 0 witnesses.
+
+## How it works
+
+`main.py` renders the picture with the Python standard library only — no
+Pillow, no network. A scanline rasterizer (ovals, polygons, capsule strokes,
+a hand-drawn stroke font) draws the courtroom at 2x supersampling,
+box-downsamples to 1024x1024, and encodes the PNG by hand (`zlib` + CRC
+chunks). A seeded LCG scatters the fluff, so output is byte-identical on
+every run.
